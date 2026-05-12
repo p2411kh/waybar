@@ -1,0 +1,27 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "spacing": 16,
+    "margin": "5 10 5 10",
+
+
+    "modules-left": [
+        "hyprland/workspaces"
+
+    ],
+
+
+    "modules-center": [
+    ],
+
+
+    "modules-right": [
+        "tray",
+        "battery",
+        "pulseaudio",
+        "clock"
+
+    ],
+
+}

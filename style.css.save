@@ -1,0 +1,48 @@
+window#waybar {
+    border-radius: 20px;
+    background: transparent;
+    background-color: transparent;
+}
+
+.modules-left > widget {
+    border: 2px solid rgba(152, 151, 26, 1);
+    border-radius: 25px;
+}
+
+hyprland#workspaces {
+    background-color: rgba(29, 32, 18, 1);
+    border-radius: 25px;
+    border: 2px solid rgba(152, 151, 26, 1);
+}
+
+#battery {
+    background-color: rgba(29, 32, 18, 1);
+    border-radius: 25px;
+    border: 2px solid rgba(152, 151, 26, 1);
+    padding: 0 8px;
+    margin: 0 2px;
+}
+
+#clock {
+    background-color: rgba(29, 32, 18, 1);
+    border-radius: 25px;
+    border: 2px solid rgba(152, 151, 26, 1);
+    padding: 0 8px;
+    margin: 0 2px;
+}
+
+#pulseaudio {
+    background-color: rgba(29, 32, 18, 1);
+    border-radius: 25px;
+    border: 2px solid rgba(152, 151, 26, 1);
+    padding: 0 8px;
+    margin: 0 2px;
+}
+
+#tray {
+    background-color: rgba(29, 32, 18, 1);
+    border-radius: 25px;
+    border: 2px solid rgba(152, 151, 26, 1);
+    padding: 0 8px;
+    margin: 0 2px;
+}
